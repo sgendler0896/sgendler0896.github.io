@@ -16,7 +16,7 @@
   const values = new URLSearchParams(location.hash.slice(1));
   const valid = values.has('access_token') && values.has('refresh_token') && /^\d+$/.test(values.get('expires_in') || '');
   const open = document.getElementById('open');
-  if (valid) open.href = `ezmov://auth/callback${location.hash}`;
+  if (valid) open.href = `ezmov://auth/callback${location.search}${location.hash}`;
   else {
     open.removeAttribute('href');
     open.setAttribute('aria-disabled', 'true');
