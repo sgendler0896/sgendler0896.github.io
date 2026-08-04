@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.ezmov.mobile",
+      "sha256_cert_fingerprints": [
+        "EF:C2:FE:AF:A8:A6:5B:25:CF:44:25:AC:6F:35:F5:7B:24:25:00:B7:F3:4F:96:D1:4A:31:A1:FA:B7:2F:CB:72"
+      ]
+    }
+  }
+]
