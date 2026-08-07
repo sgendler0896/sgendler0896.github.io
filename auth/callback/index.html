@@ -1,28 +1,7 @@
 <!doctype html>
 <html lang="en" dir="ltr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="robots" content="noindex,nofollow">
-  <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Cache-Control" content="no-store">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Complete sign-in · EZ-Mov</title>
-  <style>
-    :root{color-scheme:light dark;font-family:Inter,system-ui,sans-serif;background:#07130f;color:#f4fff9}*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at 15% 5%,#256c52 0,transparent 45%),#07130f}.card{width:min(520px,100%);padding:32px;border:1px solid #ffffff24;border-radius:26px;background:#0d1d17ed}.mark{display:grid;place-items:center;width:56px;height:56px;border-radius:18px;background:#63e0a9;color:#062016;font-size:26px;font-weight:900}h1{margin:22px 0 8px;font-size:30px}p{color:#c6d8cf;line-height:1.55}a{display:block;margin-top:28px;padding:15px 18px;border-radius:16px;text-align:center;text-decoration:none;font-weight:750;background:#63e0a9;color:#062016}.he{direction:rtl;text-align:right;margin-top:24px;padding-top:22px;border-top:1px solid #ffffff1c}.error{color:#ffb4ab}</style>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta http-equiv="Cache-Control" content="no-store"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"><title>Complete sign-in · EZ-Mov</title><link rel="stylesheet" href="/assets/site.css">
 </head>
-<body><main class="card"><div class="mark" aria-hidden="true">E</div><h1>Complete your sign-in</h1><p id="message">For your security, continue in the EZ-Mov app.</p><a id="open" href="#">Return to EZ-Mov</a><section class="he" lang="he"><h2>השלמת ההתחברות</h2><p>לשמירה על אבטחת החשבון, המשיכו באפליקציית EZ-Mov.</p></section></main><script>
-(() => {
-  const values = new URLSearchParams(location.hash.slice(1));
-  const valid = values.has('access_token') && values.has('refresh_token') && /^\d+$/.test(values.get('expires_in') || '');
-  const open = document.getElementById('open');
-  if (valid) open.href = `ezmov://auth/callback${location.search}${location.hash}`;
-  else {
-    open.removeAttribute('href');
-    open.setAttribute('aria-disabled', 'true');
-    document.getElementById('message').textContent = 'This sign-in link is incomplete or expired. Request a new link from EZ-Mov.';
-    document.getElementById('message').className = 'error';
-  }
-})();
-</script></body>
+<body class="fallback" data-route="auth"><main class="card"><img class="mark" src="/assets/ezmov-mark.svg" alt=""><h1>Continue securely in EZ-Mov</h1><p id="message-en">This private sign-in link is designed to open directly in the installed app.</p><div class="notice" data-valid-only><p>If this page opened instead, close it and tap the original email link again after enabling <strong>Open supported links</strong> for EZ-Mov in Android settings. Do not share this page or its former address.</p></div><div class="actions"><a class="button primary" href="https://play.google.com/store/apps/details?id=app.ezmov.mobile">Install or update EZ-Mov</a><a class="button secondary" href="/support/">Support</a></div><section class="language-block he" lang="he"><h2>המשך מאובטח ב־EZ-Mov</h2><p id="message-he">קישור ההתחברות הפרטי נועד להיפתח ישירות באפליקציה המותקנת.</p><div class="notice" data-valid-only><p>אם עמוד זה נפתח במקום האפליקציה, סגרו אותו ולחצו שוב על הקישור המקורי באימייל לאחר הפעלת „פתיחת קישורים נתמכים” עבור EZ-Mov בהגדרות Android. אין לשתף את העמוד או את הכתובת שהופיעה בו.</p></div></section></main><script src="/assets/fallback.js" defer></script></body>
 </html>
